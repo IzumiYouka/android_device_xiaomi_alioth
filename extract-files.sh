@@ -37,6 +37,10 @@ EOF
             [ "$2" = "" ] && return 0
             grep -q "libpiex_shim.so" "${2}" || "${PATCHELF}" --add-needed "libpiex_shim.so" "${2}"
             ;;
+        vendor/lib64/sensors.mius.proximity.so)
+            [ "$2" = "" ] && return 0
+            python3 "$(dirname "${BASH_SOURCE[0]}")/mius_poll_fixup.py" "${2}"
+            ;;
         *)
             return 1
             ;;
