@@ -2,5 +2,13 @@
   {
     "repository": "android_device_xiaomi_sm8250-common",
     "target_path": "device/xiaomi/sm8250-common"
+  },
+  {
+    "repository": "android_device_xiaomi_alioth-miuicamera",
+    "target_path": "device/xiaomi/alioth-miuicamera"
+  },
+  {
+    "repository": "android_vendor_xiaomi_alioth-miuicamera",
+    "target_path": "vendor/xiaomi/alioth-miuicamera"
   }
 ]
