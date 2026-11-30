@@ -1,4 +1,7 @@
 # Unpinned blobs from alioth_global-user 13 RKQ1.211001.001 V816.0.2.0.TKHMIXM release-keys
+# Updated to V816.0.5.0.TKHMIXM: vendor/lib/hw/audio.primary.alioth.so,
+# vendor/lib/liba2dpoffload_alioth.so, vendor/lib64/libssccalapi.so,
+# product/priv-app/HotwordEnrollment{OK,X}GoogleHEXAGON_WIDEBAND
 
 # ACDB
 vendor/etc/acdbdata/Forte/Forte_Bluetooth_cal.acdb:vendor/etc/acdbdata/Tutu/Tutu_Bluetooth_cal.acdb
