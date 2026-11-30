@@ -2,7 +2,10 @@
 # Updated to V816.0.5.0.TKHMIXM: vendor/lib/hw/audio.primary.alioth.so,
 # vendor/lib/liba2dpoffload_alioth.so, vendor/lib64/libssccalapi.so,
 # vendor/firmware/ipa_{fws,uc}.{b01,elf,mdt},
-# product/priv-app/HotwordEnrollment{OK,X}GoogleHEXAGON_WIDEBAND
+# product/priv-app/HotwordEnrollment{OK,X}GoogleHEXAGON_WIDEBAND,
+# vendor/lib64/camera/com.qti.tuned.*.bin,
+# vendor/lib64/camera/components/*.so,
+# vendor/lib64/hw/camera.qcom.so
 
 # ACDB
 vendor/etc/acdbdata/Forte/Forte_Bluetooth_cal.acdb:vendor/etc/acdbdata/Tutu/Tutu_Bluetooth_cal.acdb
