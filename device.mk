@@ -29,6 +29,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libpiex_shim
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # MiuiCamera
 $(call inherit-product, device/xiaomi/alioth-miuicamera/device.mk)
 
